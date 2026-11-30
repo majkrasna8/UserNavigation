@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- Ikone v naslovni vrstici -->
+    <item
+        android:id="@+id/action_search"
+        android:icon="@drawable/ic_search"
+        android:title="@string/action_search"
+        app:actionViewClass="androidx.appcompat.widget.SearchView"
+        app:showAsAction="always|collapseActionView" />
+
+    <item
+        android:id="@+id/action_add"
+        android:icon="@drawable/ic_add"
+        android:title="@string/action_add"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_toggle_view"
+        android:icon="@drawable/ic_grid"
+        android:title="@string/action_grid_view"
+        app:showAsAction="ifRoom" />
+
+    <!-- Overflow meni -->
+    <item
+        android:id="@+id/action_sort"
+        android:icon="@drawable/ic_sort"
+        android:title="@string/action_sort"
+        app:showAsAction="never">
+        <menu>
+            <group android:checkableBehavior="single">
+                <item
+                    android:id="@+id/sort_name_asc"
+                    android:checked="true"
+                    android:title="@string/sort_name_asc" />
+                <item
+                    android:id="@+id/sort_name_desc"
+                    android:title="@string/sort_name_desc" />
+                <item
+                    android:id="@+id/sort_year_asc"
+                    android:title="@string/sort_year_asc" />
+                <item
+                    android:id="@+id/sort_year_desc"
+                    android:title="@string/sort_year_desc" />
+            </group>
+        </menu>
+    </item>
+
+    <item
+        android:id="@+id/action_filter"
+        android:icon="@drawable/ic_filter"
+        android:title="@string/action_filter"
+        app:showAsAction="never">
+        <menu>
+            <group android:checkableBehavior="single">
+                <item
+                    android:id="@+id/filter_all"
+                    android:checked="true"
+                    android:title="@string/filter_all" />
+                <item
+                    android:id="@+id/filter_clubs"
+                    android:title="@string/tab_clubs" />
+                <item
+                    android:id="@+id/filter_players"
+                    android:title="@string/tab_players" />
+                <item
+                    android:id="@+id/filter_stadiums"
+                    android:title="@string/tab_stadiums" />
+            </group>
+            <group android:checkableBehavior="all">
+                <item
+                    android:id="@+id/filter_favorites_only"
+                    android:title="@string/filter_favorites_only" />
+            </group>
+        </menu>
+    </item>
+
+    <item
+        android:id="@+id/action_settings"
+        android:title="@string/action_settings"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_about"
+        android:title="@string/action_about"
+        app:showAsAction="never" />
+</menu>

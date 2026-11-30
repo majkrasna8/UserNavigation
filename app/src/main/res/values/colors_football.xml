@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="pitch_green">#1B5E20</color>
+    <color name="pitch_green_light">#4CAF50</color>
+    <color name="icon_default">#FF424242</color>
+</resources>
