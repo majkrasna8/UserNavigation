@@ -47,3 +47,5 @@ app/src/main/res/
 
 ## Author
 Maj – Elektrotehniška in računalniška šola Nova Gorica
+<img width="270" alt="Screenshot_20261207_094153_UserNavigation" src="https://github.com/user-attachments/assets/cca0d570-e0da-4f59-93d4-9e194d458d72" />
+<img width="270" alt="Screenshot_20261207_094153_UserNavigation" src="https://github.com/user-attachments/assets/694dbd70-64e0-4c68-a7e5-b6800261b9e8" />
